@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lei nº 9.503, de 1997 — Áudio completo</title>
+<style>
+body { font-family: system-ui, sans-serif; max-width: 640px; margin: 0 auto; padding: 32px 20px; background: #eff6ff; color: #333; }
+h1 { text-align: center; }
+p.intro { text-align: center; }
+.parte { background: #fff; border: 2px solid #2563eb; border-radius: 16px; padding: 20px; margin: 20px 0; }
+.parte h2 { margin: 0 0 8px 0; }
+.parte p { margin: 0 0 12px 0; color: #555; }
+audio { width: 100%; }
+.trecho { font-size: 14px; color: #2563eb; margin: 8px 0 0 0; }
+a.baixar { display: inline-block; margin-top: 12px; color: #2563eb; }
+</style>
+</head>
+<body>
+<h1>⚖️ Lei nº 9.503, de 1997</h1>
+<p class="intro">Código de Trânsito Brasileiro em áudio — 6h09m no total, do art. 1º ao art. 341, incluindo os artigos com sufixo de letra e o Anexo I (conceitos e definições), em 4 partes.</p>
+
+<div class="parte">
+<h2>Parte 1 de 4 — 1h32m</h2>
+<p>Do Artigo um. ao Artigo setenta e sete A., aproximadamente.</p>
+<audio controls preload="none" id="audio-1"></audio>
+<p class="trecho" id="trecho-1">Trecho 1 de 1 — aperte o play para ouvir.</p>
+<br><a class="baixar" href="lei-9503-parte-1-de-4.mp3" download>Baixar esta parte (MP3, ~22 MB)</a>
+</div>
+
+<div class="parte">
+<h2>Parte 2 de 4 — 1h32m</h2>
+<p>Do Artigo setenta e sete A. ao Artigo cento e sessenta e cinco B., aproximadamente.</p>
+<audio controls preload="none" id="audio-2"></audio>
+<p class="trecho" id="trecho-2">Trecho 1 de 1 — aperte o play para ouvir.</p>
+<br><a class="baixar" href="lei-9503-parte-2-de-4.mp3" download>Baixar esta parte (MP3, ~22 MB)</a>
+</div>
+
+<div class="parte">
+<h2>Parte 3 de 4 — 1h32m</h2>
+<p>Do Artigo cento e sessenta e cinco B. ao Artigo duzentos e setenta e nove., aproximadamente.</p>
+<audio controls preload="none" id="audio-3"></audio>
+<p class="trecho" id="trecho-3">Trecho 1 de 1 — aperte o play para ouvir.</p>
+<br><a class="baixar" href="lei-9503-parte-3-de-4.mp3" download>Baixar esta parte (MP3, ~22 MB)</a>
+</div>
+
+<div class="parte">
+<h2>Parte 4 de 4 — 1h32m</h2>
+<p>Do Artigo duzentos e setenta e nove. ao Artigo trezentos e quarenta e um. (final), aproximadamente.</p>
+<audio controls preload="none" id="audio-4"></audio>
+<p class="trecho" id="trecho-4">Trecho 1 de 1 — aperte o play para ouvir.</p>
+<br><a class="baixar" href="lei-9503-parte-4-de-4.mp3" download>Baixar esta parte (MP3, ~22 MB)</a>
+</div>
+
+<p class="intro">Texto oficial: Lei nº 9.503, de 23 de setembro de 1997 (institui o Código de Trânsito Brasileiro) — texto compilado. Áudio produzido em 12 de dezembro de 2026. Os 108 itens vetados são anunciados como "Vetado" e os 45 itens revogados (incluídos 3 artigos) como "Revogado". Redações antigas já alteradas (riscadas no Planalto) não foram lidas. O Anexo I (conceitos e definições, em texto) foi lido integralmente; o Anexo II (sinalização, em imagens/tabelas, disponível só para download no Planalto) não foi incluído.</p>
+
+<script>
+function montarParte(n, arquivos) {
+  var audio = document.getElementById('audio-' + n);
+  var rotulo = document.getElementById('trecho-' + n);
+  var i = 0;
+  audio.src = arquivos[0];
+  audio.addEventListener('ended', function () {
+    if (i + 1 < arquivos.length) {
+      i++;
+      audio.src = arquivos[i];
+      rotulo.textContent = 'Trecho ' + (i + 1) + ' de ' + arquivos.length + ' — continuando a parte ' + n + '.';
+      audio.play();
+    } else {
+      rotulo.textContent = 'Parte ' + n + ' terminada.';
+    }
+  });
+  audio.addEventListener('play', function () {
+    rotulo.textContent = 'Trecho ' + (i + 1) + ' de ' + arquivos.length + ' — tocando.';
+  });
+}
+montarParte(1, ['lei-9503-parte-1-de-4.mp3']);
+montarParte(2, ['lei-9503-parte-2-de-4.mp3']);
+montarParte(3, ['lei-9503-parte-3-de-4.mp3']);
+montarParte(4, ['lei-9503-parte-4-de-4.mp3']);
+</script>
+</body>
+</html>
