@@ -1,5 +1,7 @@
 # Lei nº 9.503, de 1997 — Áudio completo
 
+Áudio produzido em 12 de dezembro de 2026.
+
 Lei nº 9.503, de 23 de setembro de 1997 (institui o Código de Trânsito Brasileiro) — texto compilado, em áudio, em português, lida do início ao fim.
 
 **Ouça online:** https://sosmaringa.github.io/Lei-9503-1997-Codigo-Transito-Brasileiro/
